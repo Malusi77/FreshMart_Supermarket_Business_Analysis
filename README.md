@@ -1,4 +1,4 @@
-# # 🛒 FreshMart Supermarkets – Basket Size Investigation
+ # 🛒 FreshMart Supermarkets – Basket Size Investigation
 
 ## 📊 Project Overview
 

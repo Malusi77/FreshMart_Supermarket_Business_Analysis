@@ -1,0 +1,25 @@
+Table;Field;Type;Description
+Transactions;transaction_id;Text;Unique ID for each till transaction (basket).
+Transactions;store_id;Text;Store where the transaction occurred. Joins to Stores.store_id.
+Transactions;transaction_date;Date;Calendar date of the transaction (2025).
+Transactions;day_of_week;Text;Day name (Monday-Sunday), derived from the date.
+Transactions;customer_id;Text;Loyalty customer ID. BLANK when the shopper is not a loyalty member.
+Transactions;is_loyalty_member;Text;Yes / No - whether the basket was linked to a loyalty account.
+Transactions;num_items;Integer;Number of individual items in the basket.
+Transactions;basket_value_zar;Decimal;Total value of the basket in South African Rand (ZAR).
+Transactions;payment_method;Text;Card / Cash / Mobile.
+Stores;store_id;Text;Unique store identifier (primary key).
+Stores;store_name;Text;Store display name and location.
+Stores;province;Text;Gauteng / Western Cape / KwaZulu-Natal.
+Stores;store_format;Text;Large / Medium / Express - store size band.
+Stores;floor_area_sqm;Integer;Retail floor area in square metres.
+Stores;opened_year;Integer;Year the store first opened.
+Stores;region_manager;Text;Regional manager responsible for the store.
+Stores;has_nearby_competitor;Text;Yes / No - a discount competitor opened within 2km during the period.
+Stores;competitor_open_date;Date;Date the nearby discounter opened (BLANK if none).
+Stockouts;stockout_id;Text;Unique ID for a recorded stockout event.
+Stockouts;store_id;Text;Store affected. Joins to Stores.store_id.
+Stockouts;date;Date;Date of the stockout.
+Stockouts;category;Text;Product category that was out of stock.
+Stockouts;duration_hours;Integer;Approx. hours the category was unavailable that day.
+Stockouts;note;Text;Free-text operational note.

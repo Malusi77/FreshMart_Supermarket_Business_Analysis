@@ -1,0 +1,43 @@
+store_id;store_name;province;store_format;floor_area_sqm;opened_year;region_manager;has_nearby_competitor;competitor_open_date
+ST1001;FreshMart Soweto 5;Gauteng;Medium;2186;2017;N. Dlamini;No;
+ST1002;FreshMart Pretoria 3;Gauteng;Express;422;2010;T. Molefe;No;
+ST1003;FreshMart Soweto 4;Gauteng;Express;671;2013;R. Petersen;No;
+ST1004;FreshMart Pretoria 6;Gauteng;Large;3526;2017;R. Petersen;Yes;2025-09-25
+ST1005;FreshMart Benoni 8;Gauteng;Express;653;2015;P. van Wyk;No;
+ST1006;FreshMart Benoni 5;Gauteng;Large;3245;2016;T. Molefe;No;
+ST1007;FreshMart Pretoria 8;Gauteng;Large;2822;2009;N. Dlamini;No;
+ST1008;FreshMart Randburg 5;Gauteng;Medium;2020;2006;R. Petersen;Yes;2025-08-20
+ST1009;FreshMart Soweto 8;Gauteng;Medium;1438;2014;P. van Wyk;No;
+ST1010;FreshMart Randburg 1;Gauteng;Medium;2150;2020;R. Petersen;No;
+ST1011;FreshMart Soweto 7;Gauteng;Large;3405;2011;S. Naidoo;Yes;2025-08-20
+ST1012;FreshMart Sandton 7;Gauteng;Large;3050;2011;K. Mahlangu;Yes;2025-09-10
+ST1013;FreshMart Randburg 2;Gauteng;Large;4003;2018;T. Molefe;No;
+ST1014;FreshMart Sandton 8;Gauteng;Medium;1817;2020;N. Dlamini;No;
+ST1015;FreshMart Pretoria 3;Gauteng;Large;3941;2009;N. Dlamini;Yes;2025-10-15
+ST1016;FreshMart Sandton 2;Gauteng;Large;4123;2017;R. Petersen;No;
+ST1017;FreshMart Pretoria 6;Gauteng;Medium;1568;2010;T. Molefe;Yes;2025-10-15
+ST1018;FreshMart Sandton 1;Gauteng;Large;3837;2012;P. van Wyk;Yes;2025-10-15
+ST1019;FreshMart George 1;Western Cape;Express;723;2009;T. Molefe;No;
+ST1020;FreshMart Stellenbosch 2;Western Cape;Express;607;2020;K. Mahlangu;No;
+ST1021;FreshMart George 3;Western Cape;Medium;2530;2017;N. Dlamini;Yes;2025-09-10
+ST1022;FreshMart Bellville 8;Western Cape;Medium;2499;2009;S. Naidoo;No;
+ST1023;FreshMart Cape Town 6;Western Cape;Medium;1530;2007;P. van Wyk;Yes;2025-08-20
+ST1024;FreshMart George 1;Western Cape;Large;3109;2016;R. Petersen;Yes;2025-10-15
+ST1025;FreshMart Paarl 4;Western Cape;Large;2857;2018;N. Dlamini;No;
+ST1026;FreshMart Bellville 7;Western Cape;Medium;2310;2020;T. Molefe;No;
+ST1027;FreshMart Bellville 6;Western Cape;Large;4184;2013;S. Naidoo;No;
+ST1028;FreshMart Stellenbosch 1;Western Cape;Medium;2299;2020;T. Molefe;No;
+ST1029;FreshMart Paarl 4;Western Cape;Large;3442;2012;K. Mahlangu;No;
+ST1030;FreshMart Cape Town 5;Western Cape;Large;3236;2018;T. Molefe;No;
+ST1031;FreshMart Bellville 6;Western Cape;Medium;2094;2012;P. van Wyk;No;
+ST1032;FreshMart Richards Bay 8;KwaZulu-Natal;Medium;2560;2019;N. Dlamini;No;
+ST1033;FreshMart Durban 5;KwaZulu-Natal;Express;692;2012;N. Dlamini;Yes;2025-08-20
+ST1034;FreshMart Newcastle 8;KwaZulu-Natal;Express;374;2010;P. van Wyk;No;
+ST1035;FreshMart Durban 4;KwaZulu-Natal;Express;463;2011;R. Petersen;Yes;2025-08-01
+ST1036;FreshMart Pietermaritzburg 2;KwaZulu-Natal;Medium;2297;2011;S. Naidoo;No;
+ST1037;FreshMart Durban 5;KwaZulu-Natal;Express;778;2013;S. Naidoo;No;
+ST1038;FreshMart Richards Bay 2;KwaZulu-Natal;Medium;2210;2018;P. van Wyk;No;
+ST1039;FreshMart Durban 7;KwaZulu-Natal;Express;788;2014;K. Mahlangu;No;
+ST1040;FreshMart Pietermaritzburg 5;KwaZulu-Natal;Medium;1760;2014;S. Naidoo;No;
+ST1041;FreshMart Pietermaritzburg 8;KwaZulu-Natal;Medium;1691;2014;P. van Wyk;No;
+ST1042;FreshMart Umhlanga 7;KwaZulu-Natal;Medium;2015;2016;K. Mahlangu;No;

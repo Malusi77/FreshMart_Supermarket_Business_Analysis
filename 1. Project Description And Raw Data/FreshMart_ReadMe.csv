@@ -1,0 +1,11 @@
+Item;Detail
+Dataset;FreshMart Supermarkets - Basket Size Investigation (representative extract, 2025)
+Tables;Transactions (fact), Stores (dimension), Stockouts (events), Data_Dictionary
+Transactions rows;64,330
+Stores;42
+Stockout events;119
+Period covered;1 Jan 2025 - 31 Dec 2025
+Currency;South African Rand (ZAR)
+Join key;store_id links Transactions and Stockouts to Stores
+Note;This is a representative sample of transactions, not the full population.
+Note;'Basket size' can be measured by value (basket_value_zar) and/or by count (num_items).
